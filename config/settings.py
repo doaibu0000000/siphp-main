@@ -174,7 +174,7 @@ LOGIN_URL = 'login'
 # --- CONFIGURATION FOR TUNNELING & CSRF ---
 _csrf_val = _get(
     'CSRF_TRUSTED_ORIGINS',
-    'http://127.0.0.1:8000,http://localhost:8000,http://127.0.0.1,http://localhost,https://*.pinggy.link,https://*.pinggy.net,https://*.free.pinggy.net,https://*.run.pinggy-free.link,https://*.vercel.app'
+    'http://127.0.0.1:8000,http://localhost:8000,http://127.0.0.1,http://localhost,https://*.pinggy.link,https://*.pinggy.net,https://*.free.pinggy.net,https://*.run.pinggy-free.link,https://*.vercel.app,https://siphp-peni.com,https://*.siphp-peni.com'
 )
 CSRF_TRUSTED_ORIGINS = [h.strip() for h in _csrf_val.split(',') if h.strip()]
 
