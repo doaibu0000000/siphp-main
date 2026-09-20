@@ -1,21 +1,23 @@
 {% load static %}
 <!-- NAVBAR GLOBAL — satu-satunya file navbar; edit di sini berlaku ke semua halaman -->
-<nav class="bg-gradient-to-r from-teal-800 via-emerald-700 to-cyan-700 text-white shadow-lg sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-20">
+<nav class="bg-gradient-to-r from-teal-800 via-emerald-700 to-cyan-700 text-white shadow-lg sticky top-0 z-50"
+     x-data="{ mobileMenu: false }">
+
+    <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-20 gap-3">
 
         <!-- Logo & Brand -->
-        <a href="{% url 'beranda' %}" class="flex items-center gap-3 group">
+        <a href="{% url 'beranda' %}" class="flex items-center gap-3 group shrink-0">
             <div class="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden shadow-sm border-[2px] border-white group-hover:scale-105 transition-transform duration-200 bg-white shrink-0">
                 <img src="{% static 'image/logo_siphp_baru.jpg' %}" alt="Logo SIPHP Subang" class="w-full h-full object-cover">
             </div>
             <div class="flex flex-col">
                 <span class="font-extrabold text-xl tracking-wide leading-none text-white">SIPHP</span>
-                <span class="text-xs text-emerald-100 font-medium mt-0.5">Bidang Perdagangan — DKUPP Kab. Subang</span>
+                <span class="text-[10px] sm:text-xs text-emerald-100 font-medium mt-0.5 leading-tight">Bidang Perdagangan — DKUPP Kab. Subang</span>
             </div>
         </a>
 
-        <!-- Menu Utama Publik -->
-        <div class="flex items-center space-x-3 md:space-x-6 text-xs md:text-sm font-medium">
+        <!-- Menu Utama Publik (Desktop — tampil di layar besar) -->
+        <div class="hidden lg:flex items-center space-x-6 text-sm font-medium">
             <a href="{% url 'beranda' %}" class="{% if request.resolver_match.url_name == 'beranda' %}text-white border-b-2 border-white font-bold{% else %}text-emerald-100 hover:text-white{% endif %} pb-0.5 transition">
                 Beranda
             </a>
@@ -54,8 +56,8 @@
             </a>
         </div>
 
-        <!-- Tombol Dashboard / Logout (hanya jika sudah login) -->
-        <div>
+        <!-- Tombol Dashboard / Logout (Desktop — hanya jika sudah login) -->
+        <div class="hidden lg:block">
             {% if user.is_authenticated %}
                 <div class="flex items-center gap-2">
                     <a href="{% url 'dashboard_index' %}" class="bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-xs px-3.5 py-2 rounded-xl transition shadow-md flex items-center gap-1.5">
@@ -73,6 +75,89 @@
             {% endif %}
         </div>
 
+        <!-- Tombol Hamburger (Mobile & Tablet — tampil di layar kecil) -->
+        <button @click="mobileMenu = !mobileMenu"
+                class="lg:hidden text-white p-2 -mr-2 rounded-xl hover:bg-white/10 transition flex items-center justify-center w-10 h-10 shrink-0"
+                aria-label="Buka atau tutup menu navigasi"
+                :aria-expanded="mobileMenu">
+            <svg x-show="!mobileMenu" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg x-show="mobileMenu" x-cloak class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
     </div>
-</nav>
 
+    <!-- Panel Menu Mobile (menu dropdown untuk HP & Tablet) -->
+    <div x-show="mobileMenu"
+         x-cloak
+         x-transition:enter="transition ease-out duration-200"
+         x-transition:enter-start="opacity-0 -translate-y-2"
+         x-transition:enter-end="opacity-100 translate-y-0"
+         x-transition:leave="transition ease-in duration-150"
+         x-transition:leave-start="opacity-100 translate-y-0"
+         x-transition:leave-end="opacity-0 -translate-y-2"
+         class="lg:hidden border-t border-white/15 bg-gradient-to-b from-emerald-800 to-cyan-800 px-4 py-4 space-y-1 shadow-xl">
+
+        <a href="{% url 'beranda' %}" @click="mobileMenu = false"
+           class="flex items-center px-4 py-3 rounded-xl text-sm font-medium transition {% if request.resolver_match.url_name == 'beranda' %}bg-white/15 text-white font-bold{% else %}text-emerald-50 hover:bg-white/10 hover:text-white{% endif %}">
+            Beranda
+        </a>
+
+        <!-- Grup Komoditi + Sub-menu -->
+        <div class="space-y-1">
+            <a href="{% url 'komoditas' %}" @click="mobileMenu = false"
+               class="flex items-center px-4 py-3 rounded-xl text-sm font-medium transition {% if request.resolver_match.url_name == 'komoditas' or request.resolver_match.url_name == 'komoditas_ekspor' %}bg-white/15 text-white font-bold{% else %}text-emerald-50 hover:bg-white/10 hover:text-white{% endif %}">
+                Komoditi
+            </a>
+            <div class="pl-4 space-y-1">
+                <a href="{% url 'komoditas' %}" @click="mobileMenu = false"
+                   class="flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-medium text-emerald-100 hover:bg-white/10 hover:text-white transition">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span>
+                    Harga Komoditi
+                </a>
+                <a href="{% url 'komoditas_ekspor' %}" @click="mobileMenu = false"
+                   class="flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-medium text-emerald-100 hover:bg-white/10 hover:text-white transition">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span>
+                    Komoditi Ekspor
+                </a>
+            </div>
+        </div>
+
+        <a href="{% url 'berita' %}" @click="mobileMenu = false"
+           class="flex items-center px-4 py-3 rounded-xl text-sm font-medium transition {% if request.resolver_match.url_name == 'berita' or request.resolver_match.url_name == 'berita_detail' %}bg-white/15 text-white font-bold{% else %}text-emerald-50 hover:bg-white/10 hover:text-white{% endif %}">
+            Berita
+        </a>
+        <a href="{% url 'layanan_teknis' %}" @click="mobileMenu = false"
+           class="flex items-center px-4 py-3 rounded-xl text-sm font-medium transition {% if request.resolver_match.url_name == 'layanan_teknis' %}bg-white/15 text-white font-bold{% else %}text-emerald-50 hover:bg-white/10 hover:text-white{% endif %}">
+            Layanan Teknis
+        </a>
+        <a href="{% url 'profil' %}" @click="mobileMenu = false"
+           class="flex items-center px-4 py-3 rounded-xl text-sm font-medium transition {% if request.resolver_match.url_name == 'profil' %}bg-white/15 text-white font-bold{% else %}text-emerald-50 hover:bg-white/10 hover:text-white{% endif %}">
+            Profil
+        </a>
+        <a href="{% url 'kontak' %}" @click="mobileMenu = false"
+           class="flex items-center px-4 py-3 rounded-xl text-sm font-medium transition {% if request.resolver_match.url_name == 'kontak' %}bg-white/15 text-white font-bold{% else %}text-emerald-50 hover:bg-white/10 hover:text-white{% endif %}">
+            Kontak
+        </a>
+
+        <!-- Pembatas + Tombol Auth Mobile -->
+        <div class="pt-3 mt-2 border-t border-white/15">
+            {% if user.is_authenticated %}
+                <div class="space-y-2">
+                    <a href="{% url 'dashboard_index' %}" @click="mobileMenu = false"
+                       class="flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-sm px-4 py-3 rounded-xl transition shadow-md">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" />
+                        </svg>
+                        Dashboard Admin
+                    </a>
+                    <a href="{% url 'logout' %}" @click="mobileMenu = false"
+                       class="flex items-center justify-center gap-2 bg-rose-600/90 hover:bg-rose-700 text-white font-semibold text-sm px-4 py-3 rounded-xl transition">
+                        Logout
+                    </a>
+                </div>
+            {% else %}
+                {% block auth_button_mobile %}{% endblock %}
+            {% endif %}
+        </div>
+    </div>
+
+</nav>
