@@ -3,8 +3,8 @@ Django settings for config project.
 """
 
 from pathlib import Path
-import os
 from decouple import config, Csv
+import dj_database_url
 
 # Build paths inside the project like this: BASE_DIR / 'subfolder'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -82,6 +82,10 @@ DATABASES = {
     }
 }
 
+# Integrasi Database Online (Supabase / Postgres)
+db_url = config('DATABASE_URL', default=None)
+if db_url:
+    DATABASES['default'] = dj_database_url.parse(db_url, conn_max_age=600)
 
 # Password validation
 # https://docs.djangoproject.com/en/5.0/ref/settings/#auth-password-validators

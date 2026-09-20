@@ -5,3 +5,5 @@ pillow
 python-decouple
 sqlparse
 tzdata
+psycopg2-binary
+dj-database-url
