@@ -3,23 +3,43 @@ Django settings for config project.
 """
 
 from pathlib import Path
-from decouple import config, Csv
+import os
 import dj_database_url
 
 # Build paths inside the project like this: BASE_DIR / 'subfolder'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
+# Helper to read .env file locally (for development)
+def _read_env():
+    env_file = BASE_DIR / '.env'
+    env_vars = {}
+    if env_file.exists():
+        with open(env_file) as f:
+            for line in f:
+                line = line.strip()
+                if line and not line.startswith('#') and '=' in line:
+                    key, _, value = line.partition('=')
+                    env_vars[key.strip()] = value.strip().strip('"').strip("'")
+    return env_vars
+
+_env = _read_env()
+
+def _get(key, default=None):
+    """Get value from environment, fallback to .env file, then default."""
+    return os.environ.get(key) or _env.get(key) or default
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.0/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = config('SECRET_KEY')
+SECRET_KEY = _get('SECRET_KEY')
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = config('DEBUG', default=False, cast=bool)
+_debug_val = _get('DEBUG', 'False')
+DEBUG = _debug_val.lower() in ('true', '1', 'yes') if isinstance(_debug_val, str) else bool(_debug_val)
 
-ALLOWED_HOSTS = config('ALLOWED_HOSTS', default='127.0.0.1,localhost', cast=Csv())
+_allowed = _get('ALLOWED_HOSTS', '127.0.0.1,localhost')
+ALLOWED_HOSTS = [h.strip() for h in _allowed.split(',') if h.strip()]
 
 
 # Application definition
@@ -83,7 +103,7 @@ DATABASES = {
 }
 
 # Integrasi Database Online (Supabase / Postgres)
-db_url = config('DATABASE_URL', default=None)
+db_url = _get('DATABASE_URL')
 if db_url:
     DATABASES['default'] = dj_database_url.parse(db_url, conn_max_age=600)
 
@@ -152,10 +172,10 @@ LOGIN_URL = 'login'
 
 
 # --- CONFIGURATION FOR TUNNELING & CSRF ---
-CSRF_TRUSTED_ORIGINS = config(
+_csrf_val = _get(
     'CSRF_TRUSTED_ORIGINS',
-    default='http://127.0.0.1:8000,http://localhost:8000,http://127.0.0.1,http://localhost,https://*.pinggy.link,https://*.pinggy.net,https://*.free.pinggy.net,https://*.run.pinggy-free.link',
-    cast=Csv()
+    'http://127.0.0.1:8000,http://localhost:8000,http://127.0.0.1,http://localhost,https://*.pinggy.link,https://*.pinggy.net,https://*.free.pinggy.net,https://*.run.pinggy-free.link,https://*.vercel.app'
 )
+CSRF_TRUSTED_ORIGINS = [h.strip() for h in _csrf_val.split(',') if h.strip()]
 
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
