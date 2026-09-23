@@ -5,7 +5,6 @@ db.sqlite3.bak
 *.sqlite3-journal
 .venv/
 venv/
-staticfiles/
 media/
 .idea/
 .vscode/
