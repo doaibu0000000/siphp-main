@@ -1,5 +1,7 @@
 from django.contrib import messages
-from django.contrib.auth import authenticate, login, logout
+from django.contrib.auth import authenticate, login, logout, update_session_auth_hash
+from django.contrib.auth.decorators import login_required
+from django.contrib.auth.forms import PasswordChangeForm
 from django.contrib.auth.models import User
 from django.shortcuts import redirect, render
 
@@ -60,3 +62,30 @@ def register(request):
         return redirect("login")
 
     return render(request, "auth_custom/register.html")
+
+
+@login_required
+def kelola_users(request):
+    if not request.user.is_superuser:
+        messages.error(request, "Anda tidak memiliki akses ke halaman tersebut.")
+        return redirect('dashboard_index')
+        
+    users = User.objects.all().order_by('-date_joined')
+    return render(request, "admin_dashboard/kelola_users.html", {'users': users})
+
+
+@login_required
+def ubah_password(request):
+    if request.method == 'POST':
+        form = PasswordChangeForm(request.user, request.POST)
+        if form.is_valid():
+            user = form.save()
+            update_session_auth_hash(request, user)
+            messages.success(request, 'Password Anda berhasil diubah!')
+            return redirect('dashboard_index')
+        else:
+            messages.error(request, 'Terdapat kesalahan. Silakan periksa kembali.')
+    else:
+        form = PasswordChangeForm(request.user)
+    
+    return render(request, 'auth_custom/ubah_password.html', {'form': form})

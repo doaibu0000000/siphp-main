@@ -11,42 +11,14 @@ from django.utils import timezone
 
 from accounts.models import Pasar
 from harga.models import HargaKomoditas
-from .models import Komoditas
+from .models import Komoditas, Eksportir
 
 KATEGORI_EKSPOR = "Komoditi Ekspor"
 
 
 def komoditas_ekspor(request):
     """Halaman publik daftar komoditi ekspor beserta harga terkininya."""
-    latest_dates = (
-        HargaKomoditas.objects.values("komoditas_id").annotate(max_date=Max("tanggal"))
-    )
-    latest_q = Q()
-    for item in latest_dates:
-        latest_q |= Q(komoditas_id=item["komoditas_id"], tanggal=item["max_date"])
-
-    harga_map = {}
-    if latest_q:
-        harga_agg = (
-            HargaKomoditas.objects.filter(latest_q)
-            .values("komoditas_id")
-            .annotate(avg_harga=Avg("harga"))
-        )
-        for row in harga_agg:
-            harga_map[row["komoditas_id"]] = int(row["avg_harga"])
-
-    daftar_ekspor = Komoditas.objects.filter(kategori=KATEGORI_EKSPOR).order_by("nama")
-    daftar_komoditas_ekspor = [
-        {
-            "id": kom.id,
-            "nama": kom.nama,
-            "kategori": kom.kategori,
-            "satuan": kom.satuan,
-            "keterangan": kom.keterangan or "",
-            "harga_terakhir": harga_map.get(kom.id),
-        }
-        for kom in daftar_ekspor
-    ]
+    daftar_komoditas_ekspor = Eksportir.objects.all().order_by("profil_company")
 
     context = {
         "daftar_komoditas_ekspor": daftar_komoditas_ekspor,
@@ -63,8 +35,9 @@ def komoditas(request):
     selected_pasar_id = request.GET.get("pasar_id", "")
 
     today = timezone.now().date()
-    start_date = today - timedelta(days=6)
-    dates_list = [(start_date + timedelta(days=i)) for i in range(7)]
+    start_date = today.replace(day=1)
+    days_count = (today - start_date).days + 1
+    dates_list = [(start_date + timedelta(days=i)) for i in range(days_count)]
     dates_label = [d.strftime("%d %b") for d in dates_list]
 
     komoditas_filtered = daftar_komoditas_qs
@@ -223,6 +196,17 @@ def hapus_komoditas(request, id):
     return redirect("harga_komoditas")
 
 
+@staff_member_required(login_url='login')
+def kelola_komoditas(request):
+    daftar_komoditas = Komoditas.objects.all().order_by("nama")
+    daftar_pasar = Pasar.objects.all().order_by("nama_pasar")
+    context = {
+        "daftar_komoditas": daftar_komoditas,
+        "daftar_pasar": daftar_pasar,
+    }
+    return render(request, "auth_custom/kelola_komoditas.html", context)
+
+
 def api_daftar_komoditas(request):
     komoditas_qs = Komoditas.objects.all().order_by("nama")
     data = [
@@ -236,3 +220,70 @@ def api_daftar_komoditas(request):
         for k in komoditas_qs
     ]
     return JsonResponse({"status": "success", "count": len(data), "data": data}, safe=False)
+
+@staff_member_required(login_url='login')
+def kelola_eksportir(request):
+    if request.method == "POST":
+        profil_company = request.POST.get("profil_company")
+        komoditas = request.POST.get("komoditas")
+        satuan = request.POST.get("satuan", "kg")
+        tujuan_ekspor = request.POST.get("tujuan_ekspor")
+        volume_input = request.POST.get("volume")
+        
+        volume = 0
+        if volume_input:
+            val_clean = "".join(filter(str.isdigit, volume_input))
+            if val_clean:
+                volume = float(val_clean)
+                
+        if profil_company and komoditas:
+            Eksportir.objects.create(
+                profil_company=profil_company.strip(),
+                komoditas=komoditas.strip(),
+                satuan=satuan.strip(),
+                tujuan_ekspor=tujuan_ekspor.strip() if tujuan_ekspor else "",
+                volume=volume
+            )
+            messages.success(request, f'Data eksportir "{profil_company}" berhasil ditambahkan!')
+        else:
+            messages.error(request, "Profil Company dan Komoditas wajib diisi!")
+            
+        return redirect("kelola_eksportir")
+        
+    daftar_eksportir = Eksportir.objects.all().order_by("profil_company")
+    context = {
+        "daftar_eksportir": daftar_eksportir,
+    }
+    return render(request, "auth_custom/kelola_eksportir.html", context)
+
+@staff_member_required(login_url='login')
+def edit_eksportir(request, id):
+    eks = get_object_or_404(Eksportir, id=id)
+    if request.method == "POST":
+        eks.profil_company = request.POST.get("profil_company")
+        eks.komoditas = request.POST.get("komoditas")
+        eks.satuan = request.POST.get("satuan", "kg")
+        eks.tujuan_ekspor = request.POST.get("tujuan_ekspor")
+        volume_input = request.POST.get("volume")
+        
+        if volume_input:
+            val_clean = "".join(filter(str.isdigit, volume_input))
+            if val_clean:
+                eks.volume = float(val_clean)
+                
+        if eks.profil_company and eks.komoditas:
+            eks.save()
+            messages.success(request, f'Data eksportir "{eks.profil_company}" berhasil diperbarui!')
+        else:
+            messages.error(request, "Profil Company dan Komoditas wajib diisi!")
+            
+    return redirect("kelola_eksportir")
+
+@staff_member_required(login_url='login')
+def hapus_eksportir(request, id):
+    if request.method != "POST":
+        return redirect("kelola_eksportir")
+    eks = get_object_or_404(Eksportir, id=id)
+    eks.delete()
+    messages.success(request, f'Data eksportir "{eks.profil_company}" berhasil dihapus.')
+    return redirect("kelola_eksportir")

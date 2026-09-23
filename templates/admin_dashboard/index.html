@@ -1,6 +1,6 @@
 {% extends 'admin_dashboard/base_admin.html' %}
 
-{% block title %}Overview - SIPHP Dashboard Admin{% endblock %}
+{% block title %}Overview - SIPHP-PENI Dashboard Admin{% endblock %}
 {% block header_title %}Overview Dashboard{% endblock %}
 
 {% block content %}
@@ -11,7 +11,7 @@
         <div>
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-semibold border border-emerald-500/30 mb-2">
                 <span>👋</span>
-                <span>Selamat Datang di Panel Sistem SIPHP</span>
+                <span>Selamat Datang di Panel Sistem SIPHP-PENI</span>
             </div>
             <h1 class="text-xl md:text-2xl font-extrabold tracking-tight">Halo, {{ request.user.username }}!</h1>
             <p class="text-xs text-slate-300 mt-1 max-w-2xl">
@@ -109,7 +109,7 @@
                         {% for item in status_pasar_list %}
                         <tr class="hover:bg-gray-50/60 transition">
                             <td class="py-3 px-4 font-bold text-gray-900">🏛️ {{ item.pasar.nama_pasar }}</td>
-                            <td class="py-3 px-4 text-gray-500">{{ item.pasar.lokasi|default:"Subang" }}</td>
+                            <td class="py-3 px-4 text-gray-500">{{ item.pasar.lokasi|default:"-" }}</td>
                             <td class="py-3 px-4 text-center">
                                 {% if item.sudah_input %}
                                     <span class="inline-flex items-center gap-1 bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-0.5 rounded-full font-bold text-[10px]">

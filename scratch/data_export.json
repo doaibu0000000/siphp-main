@@ -1,0 +1,5252 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$b3rF7xNfRbqzg7LUy3OUIK$BYIWjVLi1Z4O3PocjkYIhMz5GT9J8n432WJHWjxaq3k=",
+    "last_login": "2026-09-20T02:56:53.574Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "ad",
+    "last_name": "min",
+    "email": "admin@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-08-03T03:18:59.670Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$ooEEs7oPMNvDRNjN28k6Tp$hdZrLzIpfxHmGRkYA8b2xDGlbMYsiH7zzwEqCHOLacI=",
+    "last_login": "2026-09-08T02:28:47.091Z",
+    "is_superuser": true,
+    "username": "admin1",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin1@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-08-03T03:47:30.523Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$0Ebwm0viylbg8gSVf3jAlP$/9TlEHlKphK1E481flugRV/h8PRYhzvcgS6mkbvYaIc=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "admin2",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-08-10T06:47:28.013Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$ScpcjknCPvIP1NR1J7RTuT$fis2wSRnKe48jXRKEZmso19ePeJxhBRrzN5zM3F/RHA=",
+    "last_login": "2026-09-07T03:58:19.011Z",
+    "is_superuser": true,
+    "username": "netaoctavia",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-08-10T06:48:01.090Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "0bnfgm7o9wjwp0utrc1kqr2l25vjfxar",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQAP-yZ0O2UMDt0Xvf0GyBlaqBpLQn499Nkx70OjOZN0y8b3naW1qnJcIAGi6_bObwTOUQ8cHlXlWoZVuXWR2JOm1TY43pdTvbv0HmlmEAdsnj7Pvk0CV7RXJWsxgS0ZY1WWEvRNSZvsPgDJH42LEIoURET_D5AtGsN2Y:1x3lEe:SObadUbFTM_rFgKO_me3QthefQr8qLiLTV9y_H98kP4",
+    "expire_date": "2026-09-22T02:06:56.561Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "3e6a8jzkoal5wdme4s4a04j7vcqaglrd",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQAP-yZ0NAFrA9evcNhF0WqRqalPZk_Ltp0oNeZybzhpi2tcatyxKnDCMYOP0ySvyUtov8SO0-K57bukyk9kQdtqvbnOV1Pdq_QU29wgikC2uLjrAMNvDlnBG9MdqyUGFtxHrPwlSKz54TBfKUMUhC5wYMGj5f9YY4hg:1x3knQ:TXhdxN2zfh85X0eTgSeYMemHFZI4fQ9tsGjnKkGsN8k",
+    "expire_date": "2026-09-22T01:38:48.158Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "7xnwgi6putmmhu7kqyp62sa4ey2en3y2",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAMAP_iuYqSOMGGsXvfgBwnFNoKJAJT1b9XSAztene6N_Syb2O_17L2U4YOHFx-WRJ9lvkQ-SHzfTG6zNs6JXMk5rTV3JZcXtez_RuMUkfogNFbCujVtwU9UmTSQJRSqzw0zNhgiCJkkw8xa4nJB3RibcNIAzv4fAGl7DZZ:1x3mzz:IGp9ZTaPrtlOPdJWHVwIozqW-vH1NPuiVHjWhycsZZk",
+    "expire_date": "2026-09-22T03:59:55.900Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "85saudd8c0ftafzncjf9ycrd1ozegsi2",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAMAP_iuYqSOMGGsXvfgBwnFNoKJAJT1b9XSAztene6N_Syb2O_17L2U4YOHFx-WRJ9lvkQ-SHzfTG6zNs6JXMk5rTV3JZcXtez_RuMUkfogNFbCujVtwU9UmTSQJRSqzw0zNhgiCJkkw8xa4nJB3RibcNIAzv4fAGl7DZZ:1x49BX:3rkbYbCTMgV2UIZmGvyrX0kPPkKMHdZzYjqvn89YQHM",
+    "expire_date": "2026-09-23T03:41:19.109Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "bhia16fo5eqe68shhcu602llbgm4hdbd",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQAP-yZ0O2UMDt0Xvf0GyBlaqBpLQn499Nkx70OjOZN0y8b3naW1qnJcIAGi6_bObwTOUQ8cHlXlWoZVuXWR2JOm1TY43pdTvbv0HmlmEAdsnj7Pvk0CV7RXJWsxgS0ZY1WWEvRNSZvsPgDJH42LEIoURET_D5AtGsN2Y:1x3lZn:uXLVDrGxjgmXOZvsgvdwkd77c7zw3nxQcbB6Brg9Enc",
+    "expire_date": "2026-09-22T02:28:47.097Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "bwx3m1cnfqfa8jscxvrwuhvhmwkqg8bn",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAMAP_iuYqSOMGGsXvfgBwnFNoKJAJT1b9XSAztene6N_Syb2O_17L2U4YOHFx-WRJ9lvkQ-SHzfTG6zNs6JXMk5rTV3JZcXtez_RuMUkfogNFbCujVtwU9UmTSQJRSqzw0zNhgiCJkkw8xa4nJB3RibcNIAzv4fAGl7DZZ:1x3n01:O4xtqV4P13JIxS71jbV3N7l9LR2WTvEN5NbopIZC8Pg",
+    "expire_date": "2026-09-22T03:59:57.290Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "h1h6a9nmuldsv9rnm6ho6bg4kma60exv",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAMAP_iuYqSOMGGsXvfgBwnFNoKJAJT1b9XSAztene6N_Syb2O_17L2U4YOHFx-WRJ9lvkQ-SHzfTG6zNs6JXMk5rTV3JZcXtez_RuMUkfogNFbCujVtwU9UmTSQJRSqzw0zNhgiCJkkw8xa4nJB3RibcNIAzv4fAGl7DZZ:1x496I:Ag-8j2B18by7HZxPQTloaHHBESVK7TrApW8Ov8o52UM",
+    "expire_date": "2026-09-23T03:35:54.248Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "hou9wxlcbwhwjthdrw62jjxx80whjri7",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQAP-yZ0O2UMDt0Xvf0GyBlaqBpLQn499Nkx70OjOZN0y8b3naW1qnJcIAGi6_bObwTOUQ8cHlXlWoZVuXWR2JOm1TY43pdTvbv0HmlmEAdsnj7Pvk0CV7RXJWsxgS0ZY1WWEvRNSZvsPgDJH42LEIoURET_D5AtGsN2Y:1x3lKk:rIkEPZ8wBfrCM2OuCvx4I5515ftA_azsTqZoe-m8NGg",
+    "expire_date": "2026-09-22T02:13:14.007Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "iq2mm0e4vgrirfhbvo5qjn13zmypjbx0",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAURO_C2hD6KSgu3XuG5n8YbNVAUtqV8e7apAvdzntvXmrgdRmHtWEepqTOyqnD7yYcHygbSHcut6pjLcs8id4UvdOmrzXhedndv4OR2_it4SOyg03WsDVGQCSnAO_RWQmZHIxBz8fcxz6AnaTOBwIHyZkodOr9AQIeOJA:1x87nP:EwtP2BLXctP5VKX8r-3urH9zMQvBZAEpkmIepxh0MA8",
+    "expire_date": "2026-10-04T03:00:51.396Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "n3yxzmte807ymr7wnz85asn1gkdy5mq8",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAMAP_iuYqSOMGGsXvfgBwnFNoKJAJT1b9XSAztene6N_Syb2O_17L2U4YOHFx-WRJ9lvkQ-SHzfTG6zNs6JXMk5rTV3JZcXtez_RuMUkfogNFbCujVtwU9UmTSQJRSqzw0zNhgiCJkkw8xa4nJB3RibcNIAzv4fAGl7DZZ:1x3mxc:gqnAFXlx3B5KKIteWhZZVgXZZxk7D3C7ot-PMPlv9kE",
+    "expire_date": "2026-09-22T03:57:28.437Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "o7hapy6dp1785ol6j92ihtndn34vhs9b",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQAP-yZ0O2UMDt0Xvf0GyBlaqBpLQn499Nkx70OjOZN0y8b3naW1qnJcIAGi6_bObwTOUQ8cHlXlWoZVuXWR2JOm1TY43pdTvbv0HmlmEAdsnj7Pvk0CV7RXJWsxgS0ZY1WWEvRNSZvsPgDJH42LEIoURET_D5AtGsN2Y:1x3lKf:3K6iPtezXUAC3z5RraizkL_KZUe1LkRVI8KLrXsYIVQ",
+    "expire_date": "2026-09-22T02:13:09.852Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "sih8wvr93ygmlp7tp9o9ln8cz0456yyb",
+  "fields": {
+    "session_data": ".eJxVjMsOgjAQAP9lz6bptqa4HL37DWRfCGogoXAy_rsh4aDXmcm8oeNtHbqt-tKNBi0gnH6ZsD592oU9eLrPQedpXUYJexIOW8NtNn9dj_ZvMHAdoAXSHIW8JE5mWiQ5cY7FYxI1ZDtnRO5LLJQbIXXSvskRhSxxQbzA5wv3OTgb:1x3mYN:5MmoKsCgFBGdQKTV8JyNCQ9z5H5K9O_KpJfXRTpFPTc",
+    "expire_date": "2026-09-22T03:31:23.712Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "tfmrnksdf3cpqf9iftwhlqt1d5ami1xy",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hAoAwMu3XsGMsBUqoYmpV0Z765NutDtf-_9l4i0rTVunZc4FXEWTpx-t0T5wW0H5U7tNss8t3WZktwVedAur3Ph5-Vw_w4q9fqtITGYYkwObJUjwJy0L6YgatTWDewSMjCBZnAjDIwYRk9eBW9Vtla8P91oN1w:1x87nl:ao_kBVl9XvZsz5kn82jUILASXDW9DEBxmGY4T1tUdfI",
+    "expire_date": "2026-10-04T03:01:13.187Z"
+  }
+},
+{
+  "model": "accounts.pasar",
+  "pk": 1,
+  "fields": {
+    "nama_pasar": "Pasar Pujasera",
+    "lokasi": null
+  }
+},
+{
+  "model": "accounts.pasar",
+  "pk": 2,
+  "fields": {
+    "nama_pasar": "Pasar Panjang",
+    "lokasi": null
+  }
+},
+{
+  "model": "accounts.pasar",
+  "pk": 3,
+  "fields": {
+    "nama_pasar": "Pasar Purwadadi",
+    "lokasi": "Purwadadi"
+  }
+},
+{
+  "model": "accounts.profiladmin",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "admin"
+    ],
+    "pasar": null
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 1,
+  "fields": {
+    "judul": "DINAS KETAHANAN PANGAN SUBANG PASTIKAN STOK PANGAN AMAN MESKI ANCAMAN KEKERINGAN MENINGKAT",
+    "ringkasan": "Untuk menjaga keterjangkauan harga pangan, Dinas Ketahanan Pangan Kabupaten Subang juga melaksanakan program Gerakan Pangan Murah (GPM)",
+    "url_sumber": "https://benpas.subang.go.id/berita/dinas-ketahanan-pangan-subang-pastikan-stok-pangan-aman-meski-ancaman-kekeringan-meningkat.html",
+    "gambar_url": "https://benpas.subang.go.id/images/berita/45c17f8e22e261468e8a630a25f4287d.jpg",
+    "gambar_file": "berita/Screenshot_2026-09-20_094743.png",
+    "created_at": "2026-08-06T01:09:25.810Z",
+    "updated_at": "2026-09-20T02:53:29.980Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 2,
+  "fields": {
+    "judul": "Bantuan Pangan Beras Mulai Disalurkan di Subang dan Purwakarta, 404.226 Warga Jadi Penerima  ",
+    "ringkasan": "",
+    "url_sumber": "https://koran.pikiran-rakyat.com/news/pr-30310412580/bantuan-pangan-beras-mulai-disalurkan-di-subang-dan-purwakarta-404226-warga-jadi-penerima",
+    "gambar_url": "https://assets.pikiran-rakyat.com/crop/0x0:0x0/720x0/webp/photo/2026/08/26/853304409.jpg",
+    "gambar_file": "",
+    "created_at": "2026-09-01T04:32:12.521Z",
+    "updated_at": "2026-09-01T04:37:08.703Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 3,
+  "fields": {
+    "judul": "EL Nino Menguji Ketahanan Pangan",
+    "ringkasan": "",
+    "url_sumber": "https://www.beritasatu.com/bplus/3023460/el-nino-menguji-ketahanan-pangan",
+    "gambar_url": "https://img2.beritasatu.com/cache/beritasatu/960x620-3/2026/09/1788237071-5000x3333.webp",
+    "gambar_file": "berita/Screenshot_2026-09-20_094434.png",
+    "created_at": "2026-09-01T04:40:49.010Z",
+    "updated_at": "2026-09-20T02:54:00.303Z"
+  }
+},
+{
+  "model": "core.pesankontak",
+  "pk": 3,
+  "fields": {
+    "nama": "Octavia",
+    "email": "octavia25@gmail.com",
+    "telepon": "",
+    "subjek": "Bidang dkupp",
+    "pesan": "Ada berapa bidang di DKUPP?",
+    "is_read": false,
+    "created_at": "2026-09-01T01:46:01.294Z"
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 1,
+  "fields": {
+    "komoditas": 22,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 2,
+  "fields": {
+    "komoditas": 23,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 3,
+  "fields": {
+    "komoditas": 4,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 4,
+  "fields": {
+    "komoditas": 3,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 5,
+  "fields": {
+    "komoditas": 5,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 6,
+  "fields": {
+    "komoditas": 26,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 7,
+  "fields": {
+    "komoditas": 19,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 8,
+  "fields": {
+    "komoditas": 18,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 9,
+  "fields": {
+    "komoditas": 20,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 10,
+  "fields": {
+    "komoditas": 21,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 11,
+  "fields": {
+    "komoditas": 14,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 12,
+  "fields": {
+    "komoditas": 15,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 13,
+  "fields": {
+    "komoditas": 11,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 14,
+  "fields": {
+    "komoditas": 12,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 15,
+  "fields": {
+    "komoditas": 13,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 16,
+  "fields": {
+    "komoditas": 36,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 17,
+  "fields": {
+    "komoditas": 37,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 18,
+  "fields": {
+    "komoditas": 2,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 19,
+  "fields": {
+    "komoditas": 43,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 20,
+  "fields": {
+    "komoditas": 51,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 21,
+  "fields": {
+    "komoditas": 50,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 22,
+  "fields": {
+    "komoditas": 44,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 23,
+  "fields": {
+    "komoditas": 49,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 24,
+  "fields": {
+    "komoditas": 47,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 25,
+  "fields": {
+    "komoditas": 48,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 26,
+  "fields": {
+    "komoditas": 52,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 27,
+  "fields": {
+    "komoditas": 42,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 28,
+  "fields": {
+    "komoditas": 56,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 29,
+  "fields": {
+    "komoditas": 58,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 30,
+  "fields": {
+    "komoditas": 40,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 31,
+  "fields": {
+    "komoditas": 38,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 32,
+  "fields": {
+    "komoditas": 41,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 33,
+  "fields": {
+    "komoditas": 39,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 34,
+  "fields": {
+    "komoditas": 28,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 35,
+  "fields": {
+    "komoditas": 32,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 36,
+  "fields": {
+    "komoditas": 45,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 37,
+  "fields": {
+    "komoditas": 29,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 38,
+  "fields": {
+    "komoditas": 25,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 39,
+  "fields": {
+    "komoditas": 8,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 40,
+  "fields": {
+    "komoditas": 6,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 41,
+  "fields": {
+    "komoditas": 7,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 42,
+  "fields": {
+    "komoditas": 57,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 43,
+  "fields": {
+    "komoditas": 27,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 44,
+  "fields": {
+    "komoditas": 35,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 45,
+  "fields": {
+    "komoditas": 33,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 46,
+  "fields": {
+    "komoditas": 34,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 47,
+  "fields": {
+    "komoditas": 54,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 48,
+  "fields": {
+    "komoditas": 16,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "21000",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 49,
+  "fields": {
+    "komoditas": 17,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 50,
+  "fields": {
+    "komoditas": 55,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 51,
+  "fields": {
+    "komoditas": 10,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 52,
+  "fields": {
+    "komoditas": 9,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 53,
+  "fields": {
+    "komoditas": 31,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 54,
+  "fields": {
+    "komoditas": 30,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 55,
+  "fields": {
+    "komoditas": 46,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 56,
+  "fields": {
+    "komoditas": 53,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 57,
+  "fields": {
+    "komoditas": 24,
+    "pasar": 1,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 58,
+  "fields": {
+    "komoditas": 22,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 59,
+  "fields": {
+    "komoditas": 23,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 60,
+  "fields": {
+    "komoditas": 4,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 61,
+  "fields": {
+    "komoditas": 3,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 62,
+  "fields": {
+    "komoditas": 5,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 63,
+  "fields": {
+    "komoditas": 26,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 64,
+  "fields": {
+    "komoditas": 19,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 65,
+  "fields": {
+    "komoditas": 18,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 66,
+  "fields": {
+    "komoditas": 20,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 67,
+  "fields": {
+    "komoditas": 21,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 68,
+  "fields": {
+    "komoditas": 14,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 69,
+  "fields": {
+    "komoditas": 15,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 70,
+  "fields": {
+    "komoditas": 11,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 71,
+  "fields": {
+    "komoditas": 12,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 72,
+  "fields": {
+    "komoditas": 13,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 73,
+  "fields": {
+    "komoditas": 36,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 74,
+  "fields": {
+    "komoditas": 37,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 75,
+  "fields": {
+    "komoditas": 2,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 76,
+  "fields": {
+    "komoditas": 43,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 77,
+  "fields": {
+    "komoditas": 51,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 78,
+  "fields": {
+    "komoditas": 50,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 79,
+  "fields": {
+    "komoditas": 44,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 80,
+  "fields": {
+    "komoditas": 49,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 81,
+  "fields": {
+    "komoditas": 47,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 82,
+  "fields": {
+    "komoditas": 48,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 83,
+  "fields": {
+    "komoditas": 52,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 84,
+  "fields": {
+    "komoditas": 42,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 85,
+  "fields": {
+    "komoditas": 56,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 86,
+  "fields": {
+    "komoditas": 58,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 87,
+  "fields": {
+    "komoditas": 40,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 88,
+  "fields": {
+    "komoditas": 38,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 89,
+  "fields": {
+    "komoditas": 41,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 90,
+  "fields": {
+    "komoditas": 39,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 91,
+  "fields": {
+    "komoditas": 28,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 92,
+  "fields": {
+    "komoditas": 32,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 93,
+  "fields": {
+    "komoditas": 45,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 94,
+  "fields": {
+    "komoditas": 29,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 95,
+  "fields": {
+    "komoditas": 25,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 96,
+  "fields": {
+    "komoditas": 8,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 97,
+  "fields": {
+    "komoditas": 6,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 98,
+  "fields": {
+    "komoditas": 7,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 99,
+  "fields": {
+    "komoditas": 57,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 100,
+  "fields": {
+    "komoditas": 27,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 101,
+  "fields": {
+    "komoditas": 35,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 102,
+  "fields": {
+    "komoditas": 33,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 103,
+  "fields": {
+    "komoditas": 34,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 104,
+  "fields": {
+    "komoditas": 54,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 105,
+  "fields": {
+    "komoditas": 16,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "23000",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 106,
+  "fields": {
+    "komoditas": 17,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 107,
+  "fields": {
+    "komoditas": 55,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 108,
+  "fields": {
+    "komoditas": 10,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 109,
+  "fields": {
+    "komoditas": 9,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 110,
+  "fields": {
+    "komoditas": 31,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 111,
+  "fields": {
+    "komoditas": 30,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 112,
+  "fields": {
+    "komoditas": 46,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 113,
+  "fields": {
+    "komoditas": 53,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 114,
+  "fields": {
+    "komoditas": 24,
+    "pasar": 2,
+    "tanggal": "2026-08-26",
+    "harga": "0",
+    "diinput_oleh": null
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 115,
+  "fields": {
+    "komoditas": 22,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 116,
+  "fields": {
+    "komoditas": 23,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 117,
+  "fields": {
+    "komoditas": 4,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 118,
+  "fields": {
+    "komoditas": 3,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 119,
+  "fields": {
+    "komoditas": 5,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 120,
+  "fields": {
+    "komoditas": 26,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 121,
+  "fields": {
+    "komoditas": 19,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 122,
+  "fields": {
+    "komoditas": 18,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 123,
+  "fields": {
+    "komoditas": 20,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 124,
+  "fields": {
+    "komoditas": 21,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 125,
+  "fields": {
+    "komoditas": 14,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 126,
+  "fields": {
+    "komoditas": 15,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 127,
+  "fields": {
+    "komoditas": 11,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 128,
+  "fields": {
+    "komoditas": 12,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 129,
+  "fields": {
+    "komoditas": 13,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 130,
+  "fields": {
+    "komoditas": 36,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 131,
+  "fields": {
+    "komoditas": 37,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 132,
+  "fields": {
+    "komoditas": 2,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 133,
+  "fields": {
+    "komoditas": 43,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 134,
+  "fields": {
+    "komoditas": 51,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 135,
+  "fields": {
+    "komoditas": 50,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 136,
+  "fields": {
+    "komoditas": 44,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 137,
+  "fields": {
+    "komoditas": 49,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 138,
+  "fields": {
+    "komoditas": 47,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 139,
+  "fields": {
+    "komoditas": 48,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 140,
+  "fields": {
+    "komoditas": 52,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 141,
+  "fields": {
+    "komoditas": 42,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 142,
+  "fields": {
+    "komoditas": 56,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 143,
+  "fields": {
+    "komoditas": 58,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 144,
+  "fields": {
+    "komoditas": 40,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 145,
+  "fields": {
+    "komoditas": 38,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 146,
+  "fields": {
+    "komoditas": 41,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 147,
+  "fields": {
+    "komoditas": 39,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 148,
+  "fields": {
+    "komoditas": 28,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 149,
+  "fields": {
+    "komoditas": 32,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 150,
+  "fields": {
+    "komoditas": 45,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 151,
+  "fields": {
+    "komoditas": 29,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 152,
+  "fields": {
+    "komoditas": 25,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 153,
+  "fields": {
+    "komoditas": 8,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 154,
+  "fields": {
+    "komoditas": 6,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 155,
+  "fields": {
+    "komoditas": 7,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 156,
+  "fields": {
+    "komoditas": 57,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 157,
+  "fields": {
+    "komoditas": 27,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 158,
+  "fields": {
+    "komoditas": 35,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 159,
+  "fields": {
+    "komoditas": 33,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 160,
+  "fields": {
+    "komoditas": 34,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 161,
+  "fields": {
+    "komoditas": 54,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 162,
+  "fields": {
+    "komoditas": 16,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "23900",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 163,
+  "fields": {
+    "komoditas": 17,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 164,
+  "fields": {
+    "komoditas": 55,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 165,
+  "fields": {
+    "komoditas": 10,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 166,
+  "fields": {
+    "komoditas": 9,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 167,
+  "fields": {
+    "komoditas": 31,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 168,
+  "fields": {
+    "komoditas": 30,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 169,
+  "fields": {
+    "komoditas": 46,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 170,
+  "fields": {
+    "komoditas": 53,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 171,
+  "fields": {
+    "komoditas": 24,
+    "pasar": 2,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 172,
+  "fields": {
+    "komoditas": 22,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 173,
+  "fields": {
+    "komoditas": 23,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 174,
+  "fields": {
+    "komoditas": 4,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 175,
+  "fields": {
+    "komoditas": 3,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 176,
+  "fields": {
+    "komoditas": 5,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 177,
+  "fields": {
+    "komoditas": 26,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 178,
+  "fields": {
+    "komoditas": 19,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 179,
+  "fields": {
+    "komoditas": 18,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 180,
+  "fields": {
+    "komoditas": 20,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 181,
+  "fields": {
+    "komoditas": 21,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 182,
+  "fields": {
+    "komoditas": 14,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 183,
+  "fields": {
+    "komoditas": 15,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 184,
+  "fields": {
+    "komoditas": 11,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 185,
+  "fields": {
+    "komoditas": 12,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 186,
+  "fields": {
+    "komoditas": 13,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 187,
+  "fields": {
+    "komoditas": 36,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 188,
+  "fields": {
+    "komoditas": 37,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 189,
+  "fields": {
+    "komoditas": 2,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 190,
+  "fields": {
+    "komoditas": 43,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 191,
+  "fields": {
+    "komoditas": 51,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 192,
+  "fields": {
+    "komoditas": 50,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 193,
+  "fields": {
+    "komoditas": 44,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 194,
+  "fields": {
+    "komoditas": 49,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 195,
+  "fields": {
+    "komoditas": 47,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 196,
+  "fields": {
+    "komoditas": 48,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 197,
+  "fields": {
+    "komoditas": 52,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 198,
+  "fields": {
+    "komoditas": 42,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 199,
+  "fields": {
+    "komoditas": 56,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 200,
+  "fields": {
+    "komoditas": 58,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 201,
+  "fields": {
+    "komoditas": 40,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 202,
+  "fields": {
+    "komoditas": 38,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 203,
+  "fields": {
+    "komoditas": 41,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 204,
+  "fields": {
+    "komoditas": 39,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 205,
+  "fields": {
+    "komoditas": 28,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 206,
+  "fields": {
+    "komoditas": 32,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 207,
+  "fields": {
+    "komoditas": 45,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 208,
+  "fields": {
+    "komoditas": 29,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 209,
+  "fields": {
+    "komoditas": 25,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 210,
+  "fields": {
+    "komoditas": 8,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 211,
+  "fields": {
+    "komoditas": 6,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 212,
+  "fields": {
+    "komoditas": 7,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 213,
+  "fields": {
+    "komoditas": 57,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 214,
+  "fields": {
+    "komoditas": 27,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 215,
+  "fields": {
+    "komoditas": 35,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 216,
+  "fields": {
+    "komoditas": 33,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 217,
+  "fields": {
+    "komoditas": 34,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 218,
+  "fields": {
+    "komoditas": 54,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 219,
+  "fields": {
+    "komoditas": 16,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "21100",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 220,
+  "fields": {
+    "komoditas": 17,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 221,
+  "fields": {
+    "komoditas": 55,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 222,
+  "fields": {
+    "komoditas": 10,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 223,
+  "fields": {
+    "komoditas": 9,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 224,
+  "fields": {
+    "komoditas": 31,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 225,
+  "fields": {
+    "komoditas": 30,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 226,
+  "fields": {
+    "komoditas": 46,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 227,
+  "fields": {
+    "komoditas": 53,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 228,
+  "fields": {
+    "komoditas": 24,
+    "pasar": 1,
+    "tanggal": "2026-08-27",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 229,
+  "fields": {
+    "komoditas": 22,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "20000",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 230,
+  "fields": {
+    "komoditas": 23,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 231,
+  "fields": {
+    "komoditas": 4,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 232,
+  "fields": {
+    "komoditas": 3,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 233,
+  "fields": {
+    "komoditas": 5,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 234,
+  "fields": {
+    "komoditas": 26,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 235,
+  "fields": {
+    "komoditas": 19,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 236,
+  "fields": {
+    "komoditas": 18,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 237,
+  "fields": {
+    "komoditas": 20,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 238,
+  "fields": {
+    "komoditas": 21,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 239,
+  "fields": {
+    "komoditas": 14,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 240,
+  "fields": {
+    "komoditas": 15,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 241,
+  "fields": {
+    "komoditas": 11,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 242,
+  "fields": {
+    "komoditas": 12,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 243,
+  "fields": {
+    "komoditas": 13,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 244,
+  "fields": {
+    "komoditas": 36,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 245,
+  "fields": {
+    "komoditas": 37,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 246,
+  "fields": {
+    "komoditas": 2,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 247,
+  "fields": {
+    "komoditas": 43,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 248,
+  "fields": {
+    "komoditas": 51,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 249,
+  "fields": {
+    "komoditas": 50,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 250,
+  "fields": {
+    "komoditas": 44,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 251,
+  "fields": {
+    "komoditas": 49,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 252,
+  "fields": {
+    "komoditas": 47,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 253,
+  "fields": {
+    "komoditas": 48,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 254,
+  "fields": {
+    "komoditas": 52,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 255,
+  "fields": {
+    "komoditas": 42,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 256,
+  "fields": {
+    "komoditas": 56,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 257,
+  "fields": {
+    "komoditas": 58,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 258,
+  "fields": {
+    "komoditas": 40,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 259,
+  "fields": {
+    "komoditas": 38,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 260,
+  "fields": {
+    "komoditas": 41,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 261,
+  "fields": {
+    "komoditas": 39,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 262,
+  "fields": {
+    "komoditas": 28,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 263,
+  "fields": {
+    "komoditas": 32,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 264,
+  "fields": {
+    "komoditas": 45,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 265,
+  "fields": {
+    "komoditas": 29,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 266,
+  "fields": {
+    "komoditas": 25,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 267,
+  "fields": {
+    "komoditas": 8,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 268,
+  "fields": {
+    "komoditas": 6,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 269,
+  "fields": {
+    "komoditas": 7,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 270,
+  "fields": {
+    "komoditas": 57,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 271,
+  "fields": {
+    "komoditas": 27,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 272,
+  "fields": {
+    "komoditas": 35,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 273,
+  "fields": {
+    "komoditas": 33,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 274,
+  "fields": {
+    "komoditas": 34,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 275,
+  "fields": {
+    "komoditas": 54,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 276,
+  "fields": {
+    "komoditas": 16,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "23000",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 277,
+  "fields": {
+    "komoditas": 17,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 278,
+  "fields": {
+    "komoditas": 55,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 279,
+  "fields": {
+    "komoditas": 10,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 280,
+  "fields": {
+    "komoditas": 9,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 281,
+  "fields": {
+    "komoditas": 31,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 282,
+  "fields": {
+    "komoditas": 30,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 283,
+  "fields": {
+    "komoditas": 46,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 284,
+  "fields": {
+    "komoditas": 53,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 285,
+  "fields": {
+    "komoditas": 24,
+    "pasar": 2,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 286,
+  "fields": {
+    "komoditas": 9,
+    "pasar": 1,
+    "tanggal": "2026-09-01",
+    "harga": "0",
+    "diinput_oleh": [
+      "netaoctavia"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 288,
+  "fields": {
+    "komoditas": 22,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "20000",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 289,
+  "fields": {
+    "komoditas": 23,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 290,
+  "fields": {
+    "komoditas": 4,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 291,
+  "fields": {
+    "komoditas": 3,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 292,
+  "fields": {
+    "komoditas": 5,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 293,
+  "fields": {
+    "komoditas": 26,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 294,
+  "fields": {
+    "komoditas": 19,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 295,
+  "fields": {
+    "komoditas": 18,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 296,
+  "fields": {
+    "komoditas": 20,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 297,
+  "fields": {
+    "komoditas": 21,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 298,
+  "fields": {
+    "komoditas": 14,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 299,
+  "fields": {
+    "komoditas": 15,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 300,
+  "fields": {
+    "komoditas": 11,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 301,
+  "fields": {
+    "komoditas": 12,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 302,
+  "fields": {
+    "komoditas": 13,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 303,
+  "fields": {
+    "komoditas": 36,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 304,
+  "fields": {
+    "komoditas": 37,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 305,
+  "fields": {
+    "komoditas": 2,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 306,
+  "fields": {
+    "komoditas": 43,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 307,
+  "fields": {
+    "komoditas": 51,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 308,
+  "fields": {
+    "komoditas": 50,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 309,
+  "fields": {
+    "komoditas": 44,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 310,
+  "fields": {
+    "komoditas": 49,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 311,
+  "fields": {
+    "komoditas": 47,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 312,
+  "fields": {
+    "komoditas": 48,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 313,
+  "fields": {
+    "komoditas": 52,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 314,
+  "fields": {
+    "komoditas": 42,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 315,
+  "fields": {
+    "komoditas": 56,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 316,
+  "fields": {
+    "komoditas": 58,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 317,
+  "fields": {
+    "komoditas": 40,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 318,
+  "fields": {
+    "komoditas": 38,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 319,
+  "fields": {
+    "komoditas": 41,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 320,
+  "fields": {
+    "komoditas": 39,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 321,
+  "fields": {
+    "komoditas": 28,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 322,
+  "fields": {
+    "komoditas": 32,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 323,
+  "fields": {
+    "komoditas": 45,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 324,
+  "fields": {
+    "komoditas": 29,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 325,
+  "fields": {
+    "komoditas": 25,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 326,
+  "fields": {
+    "komoditas": 8,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 327,
+  "fields": {
+    "komoditas": 6,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 328,
+  "fields": {
+    "komoditas": 7,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 329,
+  "fields": {
+    "komoditas": 57,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 330,
+  "fields": {
+    "komoditas": 27,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 331,
+  "fields": {
+    "komoditas": 35,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 332,
+  "fields": {
+    "komoditas": 33,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 333,
+  "fields": {
+    "komoditas": 34,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 334,
+  "fields": {
+    "komoditas": 54,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 335,
+  "fields": {
+    "komoditas": 16,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "23000",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 336,
+  "fields": {
+    "komoditas": 17,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 337,
+  "fields": {
+    "komoditas": 55,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 338,
+  "fields": {
+    "komoditas": 10,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 339,
+  "fields": {
+    "komoditas": 9,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 340,
+  "fields": {
+    "komoditas": 31,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 341,
+  "fields": {
+    "komoditas": 30,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 342,
+  "fields": {
+    "komoditas": 46,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 343,
+  "fields": {
+    "komoditas": 53,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 344,
+  "fields": {
+    "komoditas": 24,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "harga.hargakomoditas",
+  "pk": 345,
+  "fields": {
+    "komoditas": 60,
+    "pasar": 2,
+    "tanggal": "2026-09-20",
+    "harga": "0",
+    "diinput_oleh": [
+      "admin"
+    ]
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 2,
+  "fields": {
+    "nama": "Gula Pasir",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": ""
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 3,
+  "fields": {
+    "nama": "Beras Premium",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 4,
+  "fields": {
+    "nama": "Beras Medium",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 5,
+  "fields": {
+    "nama": "Beras SPHP",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 6,
+  "fields": {
+    "nama": "Minyak Goreng Curah",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 7,
+  "fields": {
+    "nama": "Minyak Goreng Kemasan Sederhana",
+    "kategori": null,
+    "satuan": "Liter",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 8,
+  "fields": {
+    "nama": "Merk Minyak Kita",
+    "kategori": null,
+    "satuan": "Liter",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 9,
+  "fields": {
+    "nama": "Tepung Terigu Segitiga Biru",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 10,
+  "fields": {
+    "nama": "Tepung Terigu Curah",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 11,
+  "fields": {
+    "nama": "Daging Sapi",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 12,
+  "fields": {
+    "nama": "Daging Sapi Paha Belakang",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 13,
+  "fields": {
+    "nama": "Daging Sapi Paha Depan",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 14,
+  "fields": {
+    "nama": "Daging Ayam Boiler",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 15,
+  "fields": {
+    "nama": "Daging Ayam Kampung",
+    "kategori": null,
+    "satuan": "Ekor",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 16,
+  "fields": {
+    "nama": "Telur Ayam Boiler",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 17,
+  "fields": {
+    "nama": "Telur Ayam Kampung",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 18,
+  "fields": {
+    "nama": "Cabe Merah Keriting",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 19,
+  "fields": {
+    "nama": "Cabe Merah Besar",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 20,
+  "fields": {
+    "nama": "Cabe Rawit Hijau",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 21,
+  "fields": {
+    "nama": "Cabe Rawit Merah",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 22,
+  "fields": {
+    "nama": "Bawang Merah",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 23,
+  "fields": {
+    "nama": "Bawang Putih Super",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 24,
+  "fields": {
+    "nama": "Wortel",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 25,
+  "fields": {
+    "nama": "Kol",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 26,
+  "fields": {
+    "nama": "Buncis",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 27,
+  "fields": {
+    "nama": "Sawi Hijau",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 28,
+  "fields": {
+    "nama": "Kangkung",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 29,
+  "fields": {
+    "nama": "Ketimun",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 30,
+  "fields": {
+    "nama": "Tomat Merah Super",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 31,
+  "fields": {
+    "nama": "Tomat Hijau",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 32,
+  "fields": {
+    "nama": "Kentang",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 33,
+  "fields": {
+    "nama": "Susu Kental Manis Frisian Flag",
+    "kategori": null,
+    "satuan": "397 gr/kl",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 34,
+  "fields": {
+    "nama": "Susu Kental Manis Indomilk",
+    "kategori": null,
+    "satuan": "398 gr/kl",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 35,
+  "fields": {
+    "nama": "Susu Bubuk SGM Balita",
+    "kategori": null,
+    "satuan": "400 gr",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 36,
+  "fields": {
+    "nama": "Garam Beryodium Bata",
+    "kategori": null,
+    "satuan": "1 Bata",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 37,
+  "fields": {
+    "nama": "Garam Beryodium Halus",
+    "kategori": null,
+    "satuan": "Bungkus",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 38,
+  "fields": {
+    "nama": "Kacang Kedelai",
+    "kategori": null,
+    "satuan": "Kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 39,
+  "fields": {
+    "nama": "Kacang Tanah",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 40,
+  "fields": {
+    "nama": "Kacang Hijau",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 41,
+  "fields": {
+    "nama": "Kacang Panjang",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 42,
+  "fields": {
+    "nama": "Indomie kari Ayam",
+    "kategori": null,
+    "satuan": "Bungkus",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 43,
+  "fields": {
+    "nama": "Ikan Asin Teri No.2",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 44,
+  "fields": {
+    "nama": "Ikan Kembung",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 45,
+  "fields": {
+    "nama": "Ketela Pohon",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 46,
+  "fields": {
+    "nama": "Ubi Jalar",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 47,
+  "fields": {
+    "nama": "Ikan Mas",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 48,
+  "fields": {
+    "nama": "Ikan Nila",
+    "kategori": "Komoditi Ekspor",
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 49,
+  "fields": {
+    "nama": "Ikan Lele",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 50,
+  "fields": {
+    "nama": "Ikan Gurame",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 51,
+  "fields": {
+    "nama": "Ikan Bawal Air Tawar",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 52,
+  "fields": {
+    "nama": "Ikan Patin",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 53,
+  "fields": {
+    "nama": "Udang",
+    "kategori": "Komoditi Ekspor",
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 54,
+  "fields": {
+    "nama": "Tahu",
+    "kategori": null,
+    "satuan": "Bungkus",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 55,
+  "fields": {
+    "nama": "Tempe",
+    "kategori": null,
+    "satuan": "Lonjor",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 56,
+  "fields": {
+    "nama": "Jagung Pipilan Kering Pakan",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 57,
+  "fields": {
+    "nama": "Pisang Ambon",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 58,
+  "fields": {
+    "nama": "Jeruk",
+    "kategori": null,
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "komoditas.komoditas",
+  "pk": 60,
+  "fields": {
+    "nama": "ayam",
+    "kategori": "Komoditi Ekspor",
+    "satuan": "kg",
+    "keterangan": null
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-09-08T04:01:48.188Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "accounts",
+      "pasar"
+    ],
+    "object_id": "3",
+    "object_repr": "Pasar Purwadadi",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-09-08T04:01:57.371Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "accounts",
+      "pasar"
+    ],
+    "object_id": "3",
+    "object_repr": "Pasar Purwadadi",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-09-08T04:02:28.153Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "harga",
+      "hargakomoditas"
+    ],
+    "object_id": "229",
+    "object_repr": "Bawang Merah (Pasar Panjang) - 2026-09-01: Rp 20,000",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Harga\"]}}]"
+  }
+}
+]

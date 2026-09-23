@@ -37,46 +37,53 @@ def beranda(request):
     avg_harga = avg_harga_query.aggregate(Avg("harga"))["harga__avg"] or 0
     berita_list = Berita.objects.all().order_by("-created_at")[:3]
 
-    harga_today = HargaKomoditas.objects.filter(tanggal=today).select_related(
-        "komoditas", "pasar"
-    )
-    if selected_pasar_id:
-        harga_today = harga_today.filter(pasar_id=selected_pasar_id)
-
     data_harga_formatted = []
 
-    # Batch fetch semua harga kemarin (1 query)
-    harga_yesterday_qs = HargaKomoditas.objects.filter(tanggal=yesterday).select_related(
-        "komoditas", "pasar"
-    )
+    # Batch fetch semua harga kemarin
+    harga_yesterday_qs = HargaKomoditas.objects.filter(tanggal=yesterday)
     if selected_pasar_id:
         harga_yesterday_qs = harga_yesterday_qs.filter(pasar_id=selected_pasar_id)
-    harga_yesterday_map = {}
-    for hy in harga_yesterday_qs:
-        harga_yesterday_map[(hy.komoditas_id, hy.pasar_id)] = hy.harga
+    hy_agg = harga_yesterday_qs.values("komoditas_id").annotate(avg_harga=Avg("harga"))
+    harga_yesterday_map = {hy["komoditas_id"]: int(hy["avg_harga"]) for hy in hy_agg}
 
-    for h in harga_today:
-        key = (h.komoditas_id, h.pasar_id)
-        harga_kemarin_val = harga_yesterday_map.get(key, 0)
-        has_yesterday = key in harga_yesterday_map
-        perubahan = h.harga - harga_kemarin_val if has_yesterday else 0
+    # Batch fetch semua harga hari ini
+    harga_today_qs = HargaKomoditas.objects.filter(tanggal=today)
+    if selected_pasar_id:
+        harga_today_qs = harga_today_qs.filter(pasar_id=selected_pasar_id)
+    ht_agg = harga_today_qs.values("komoditas_id").annotate(avg_harga=Avg("harga"))
+    harga_today_map = {ht["komoditas_id"]: int(ht["avg_harga"]) for ht in ht_agg}
+
+    daftar_komoditas = Komoditas.objects.all().order_by("nama")
+
+    if selected_pasar_id:
+        try:
+            nama_pasar = Pasar.objects.get(id=selected_pasar_id).nama_pasar
+        except:
+            nama_pasar = "Semua Pasar"
+    else:
+        nama_pasar = "Rata-rata Semua Pasar"
+
+    for kom in daftar_komoditas:
+        harga_hari_ini = harga_today_map.get(kom.id, 0)
+        harga_kemarin_val = harga_yesterday_map.get(kom.id, 0)
+        
+        has_yesterday = harga_kemarin_val > 0
+        perubahan = harga_hari_ini - harga_kemarin_val if (has_yesterday and harga_hari_ini > 0) else 0
 
         data_harga_formatted.append({
-            "nama_item": (
-                f"{h.komoditas.nama} ({h.pasar.nama_pasar})"
-                if h.pasar
-                else h.komoditas.nama
-            ),
-            "satuan": h.komoditas.satuan,
+            "nama_item": kom.nama,
+            "nama_pasar": nama_pasar,
+            "satuan": kom.satuan,
             "harga_kemarin": harga_kemarin_val,
-            "harga_hari_ini": h.harga,
+            "harga_hari_ini": harga_hari_ini,
             "perubahan": perubahan,
             "perubahan_abs": abs(perubahan),
         })
 
     # LOGIKA GRAFIK TREN HARGA 7 HARI TERAKHIR
-    start_date = today - timedelta(days=6)
-    dates_list = [(start_date + timedelta(days=i)) for i in range(7)]
+    start_date = today.replace(day=1)
+    days_count = (today - start_date).days + 1
+    dates_list = [(start_date + timedelta(days=i)) for i in range(days_count)]
     dates_label = [d.strftime("%d %b") for d in dates_list]
 
     daftar_komoditas = Komoditas.objects.all()
@@ -365,37 +372,123 @@ def hapus_pasar(request, pasar_id):
 @staff_member_required(login_url='login')
 def export_harga_csv(request):
     selected_pasar_id = request.GET.get("pasar_id")
-    selected_tanggal = request.GET.get("tanggal")
+    selected_tanggal = request.GET.get("tanggal", timezone.now().date().strftime("%Y-%m-%d"))
 
-    qs = HargaKomoditas.objects.select_related("komoditas", "pasar", "diinput_oleh").all()
+    pasar_aktif = None
     if selected_pasar_id:
-        qs = qs.filter(pasar_id=selected_pasar_id)
-    if selected_tanggal:
-        qs = qs.filter(tanggal=selected_tanggal)
+        pasar_aktif = Pasar.objects.filter(id=selected_pasar_id).first()
+    else:
+        pasar_aktif = Pasar.objects.first()
 
-    qs = qs.order_by("-tanggal", "pasar__nama_pasar", "komoditas__nama")
+    daftar_komoditas = Komoditas.objects.all().order_by("nama")
+    harga_existing_map = {}
+    harga_terakhir_map = {}
+
+    if pasar_aktif:
+        for h in HargaKomoditas.objects.filter(pasar=pasar_aktif, tanggal=selected_tanggal):
+            harga_existing_map[h.komoditas_id] = h
+
+        for h in HargaKomoditas.objects.filter(pasar=pasar_aktif).order_by("tanggal", "id"):
+            harga_terakhir_map[h.komoditas_id] = h
 
     response = HttpResponse(content_type="text/csv; charset=utf-8")
-    filename = f"rekap_harga_pangan_{selected_tanggal or timezone.now().date().strftime('%Y-%m-%d')}.csv"
+    filename = f"rekap_harga_pangan_{selected_tanggal}.csv"
     response["Content-Disposition"] = f'attachment; filename="{filename}"'
 
     # Write BOM for Excel UTF-8 compatibility
     response.write("\ufeff".encode("utf8"))
     writer = csv.writer(response)
-    writer.writerow(["No", "Tanggal", "Nama Pasar", "Komoditas", "Satuan", "Harga (Rp)", "Petugas Input"])
+    writer.writerow(["No", "Tanggal Pemantauan", "Nama Pasar", "Komoditas", "Kategori", "Satuan", "Harga (Rp)", "Keterangan"])
 
-    for idx, item in enumerate(qs, start=1):
+    for idx, kom in enumerate(daftar_komoditas, start=1):
+        existing = harga_existing_map.get(kom.id)
+        terakhir = harga_terakhir_map.get(kom.id)
+        
+        if existing:
+            harga_val = int(existing.harga)
+            keterangan = "Harga Aktual"
+        elif terakhir:
+            harga_val = int(terakhir.harga)
+            keterangan = f"Harga Terakhir ({terakhir.tanggal.strftime('%d-%m-%Y')})"
+        else:
+            harga_val = 0
+            keterangan = "Belum Ada Data"
+
         writer.writerow([
             idx,
-            item.tanggal.strftime("%Y-%m-%d"),
-            item.pasar.nama_pasar if item.pasar else "-",
-            item.komoditas.nama if item.komoditas else "-",
-            item.komoditas.satuan if item.komoditas else "kg",
-            int(item.harga),
-            item.diinput_oleh.username if item.diinput_oleh else "-",
+            selected_tanggal,
+            pasar_aktif.nama_pasar if pasar_aktif else "-",
+            kom.nama,
+            kom.kategori or "-",
+            kom.satuan or "kg",
+            harga_val,
+            keterangan,
         ])
 
     return response
+
+@staff_member_required(login_url='login')
+def import_harga_csv(request):
+    import io
+    if request.method == "POST":
+        csv_file = request.FILES.get("file")
+        if not csv_file:
+            messages.error(request, "Harap pilih file CSV untuk diupload.")
+            return redirect("harga_komoditas")
+            
+        if not csv_file.name.endswith('.csv'):
+            messages.error(request, "Format file tidak valid. Harap upload file CSV.")
+            return redirect("harga_komoditas")
+
+        try:
+            file_data = csv_file.read().decode('utf-8-sig')
+            csv_reader = csv.reader(io.StringIO(file_data))
+            header = next(csv_reader)
+            
+            count_updated = 0
+            for row in csv_reader:
+                if len(row) >= 7:
+                    tanggal_str = row[1].strip()
+                    nama_pasar = row[2].strip()
+                    nama_komoditas = row[3].strip()
+                    harga_str = row[6].strip()
+                    
+                    try:
+                        tanggal = timezone.datetime.strptime(tanggal_str, "%Y-%m-%d").date()
+                    except ValueError:
+                        continue
+                        
+                    pasar_obj = Pasar.objects.filter(nama_pasar__iexact=nama_pasar).first()
+                    komoditas_obj = Komoditas.objects.filter(nama__iexact=nama_komoditas).first()
+                    
+                    if not pasar_obj or not komoditas_obj:
+                        continue
+                        
+                    val_clean = "".join(filter(str.isdigit, harga_str))
+                    if val_clean:
+                        harga_val = int(val_clean)
+                        if harga_val > 0:
+                            HargaKomoditas.objects.update_or_create(
+                                komoditas=komoditas_obj,
+                                pasar=pasar_obj,
+                                tanggal=tanggal,
+                                defaults={
+                                    "harga": harga_val,
+                                    "diinput_oleh": request.user,
+                                }
+                            )
+                            count_updated += 1
+
+            if count_updated > 0:
+                messages.success(request, f"Berhasil mengimport dan memperbarui {count_updated} harga komoditas!")
+            else:
+                messages.warning(request, "Tidak ada data yang diimport. Pastikan format sesuai dan nilai harga di atas 0.")
+                
+        except Exception as e:
+            messages.error(request, f"Terjadi kesalahan saat memproses file: {str(e)}")
+            
+    return redirect("harga_komoditas")
+
 
 
 def api_harga_komoditas(request):
