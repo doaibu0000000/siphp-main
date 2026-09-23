@@ -154,8 +154,9 @@ STATICFILES_DIRS = [
 
 STATIC_ROOT = BASE_DIR / 'staticfiles'
 
-# WhiteNoise — compress & cache static files untuk production (Vercel)
-STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+# WhiteNoise — compress static files untuk production (Vercel)
+# Tidak pakai Manifest agar JS bisa akses file tanpa hash
+STATICFILES_STORAGE = 'whitenoise.storage.CompressedStaticFilesStorage'
 
 # Media files (untuk upload file/gambar)
 MEDIA_URL = '/media/'
