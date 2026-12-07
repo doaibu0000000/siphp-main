@@ -18,7 +18,7 @@
     <img src="https://img.shields.io/badge/Framework-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
     <img src="https://img.shields.io/badge/Database-PostgreSQL%20%2F%20SQLite-336791?style=flat-square&logo=postgresql&logoColor=white" alt="Database PostgreSQL / SQLite" />
     <img src="https://img.shields.io/badge/Arsitektur-RBAC%203%20Level-10B981?style=flat-square" alt="RBAC 3 Level" />
-    <a href="https://www.siphp-peni.com"><img src="https://img.shields.io/badge/Live%20Portal-siphp--peni.com-046A53?style=flat-square&logo=vercel&logoColor=white" alt="siphp-peni.com" /></a>
+    <a href="https://www.siphp-peni.com"><img src="https://img.shields.io/badge/Live%20Portal-siphp--peni.com-046A53?style=flat-square" alt="siphp-peni.com" /></a>
   </p>
 
   <p>
@@ -50,7 +50,7 @@
 - **Visualisasi Geospasial & Tren Historis**: Memadukan peta interaktif **Leaflet.js** per titik pasar dengan grafik multi-komoditas **Chart.js** sejak awal bulan.
 - **Layanan Publik & Informasi Perdagangan Terpadu**: Menyediakan kanal data komoditas ekspor & eksportir, berita ketahanan pangan, unduhan berkas SOP/formulir layanan teknis, dokumen Tupoksi Perbup, serta kotak aspirasi warga.
 - **Isolasi Tugas Admin Pasar vs Admin Utama**: Petugas pasar hanya dapat menginput harga di pasar tempatnya bertugas, sementara Admin Utama DKUPP mengelola seluruh pasar, master komoditas, eksportir, berita, pesan warga, dan manajemen akun pengelola.
-- **Siap Produksi di Vercel**: Terkonfigurasi dengan `WhiteNoise` (`CompressedStaticFilesStorage`), `dj-database-url` untuk PostgreSQL/Supabase, serta `vercel.json` berbasis `@vercel/python`.
+- **Konfigurasi Siap Produksi**: Terkonfigurasi dengan `WhiteNoise` (`CompressedStaticFilesStorage`), `dj-database-url` untuk koneksi PostgreSQL, serta dukungan WSGI/ASGI standar melalui `config/wsgi.py`.
 
 ---
 
@@ -240,7 +240,7 @@ Aplikasi menyediakan tiga endpoint REST JSON baca-publik serta utilitas pertukar
 | **Visualisasi Data** | Chart.js (grafik garis tren harga multi-komoditas) & Leaflet.js (peta interaktif Subang) |
 | **Basis Data** | PostgreSQL (via `DATABASE_URL` + `dj-database-url` & `psycopg2-binary`) atau SQLite lokal (`db.sqlite3`) |
 | **Static Assets & Media** | WhiteNoise (`whitenoise.storage.CompressedStaticFilesStorage`) & Pillow |
-| **Deployment Produksi** | Vercel Python Runtime (`config/wsgi.py`, `@vercel/python`) pada domain `siphp-peni.com` |
+| **Gateway Server & Domain** | Django WSGI/ASGI (`config/wsgi.py`, `config/asgi.py`) pada domain `siphp-peni.com` |
 
 ---
 
@@ -260,7 +260,6 @@ siphp-main/
 ├── docs/                       # Aset dokumentasi (logo.png & screenshots/*.webp)
 ├── manage.py                   # Entry point CLI manajemen Django
 ├── requirements.txt            # Daftar dependensi Python
-├── vercel.json                 # Konfigurasi build & routing WSGI untuk Vercel
 ├── .env.example                # Template variabel lingkungan (.env)
 ├── db.sqlite3                  # Basis data SQLite bawaan pengembangan lokal
 ├── dummy_data.py               # Skrip pengisi data harga contoh harian
@@ -273,9 +272,9 @@ siphp-main/
 
 ### 1. Prasyarat
 
-- **Python 3.10+** (rekomendasi **Python 3.12** sesuai `vercel.json`)
+- **Python 3.10+** (disarankan **Python 3.12**)
 - **pip** / `venv`
-- Opsional: **PostgreSQL / Supabase** apabila ingin menggunakan basis data cloud via `DATABASE_URL`
+- Opsional: **PostgreSQL** apabila ingin menggunakan basis data server via `DATABASE_URL`
 
 ### 2. Pengaturan Lokal
 
@@ -314,16 +313,16 @@ siphp-main/
    ```
    Akses portal publik di `http://127.0.0.1:8000/` dan panel admin di `http://127.0.0.1:8000/login/`.
 
-### 3. Deployment ke Vercel
+### 3. Konfigurasi Lingkungan Produksi
 
-Proyek sudah menyertakan [`vercel.json`](vercel.json) dengan runtime `@vercel/python` (`config/wsgi.py`). Atur variabel lingkungan di Dashboard Vercel:
+Aplikasi dijalankan menggunakan entry point WSGI (`config/wsgi.py`) dengan layanan aset statis **WhiteNoise**. Atur variabel lingkungan berikut di server produksi:
 
 | Variabel | Contoh Nilai | Keterangan |
 | :--- | :--- | :--- |
 | `SECRET_KEY` | String acak kuat Django | Wajib diisi pada mode produksi |
 | `DEBUG` | `False` | Nonaktifkan debug di server publik |
-| `ALLOWED_HOSTS` | `.vercel.app,siphp-peni.com,www.siphp-peni.com` | Host domain produksi yang diizinkan |
-| `DATABASE_URL` | `postgresql://user:pass@host:5432/db` | Koneksi PostgreSQL/Supabase produksi |
+| `ALLOWED_HOSTS` | `siphp-peni.com,www.siphp-peni.com` | Host domain produksi yang diizinkan |
+| `DATABASE_URL` | `postgresql://user:pass@host:5432/db` | Koneksi PostgreSQL produksi (opsional jika tetap memakai SQLite) |
 | `CSRF_TRUSTED_ORIGINS` | `https://siphp-peni.com,https://www.siphp-peni.com` | Origin HTTPS tepercaya untuk form & CSRF |
 
 ---
